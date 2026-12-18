@@ -1,29 +1,49 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VDO</title>
-  <style>
-    body {
-      margin: 0;
-      background-color: #000;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
-    video {
-      width: 100%;
-      max-width: 900px;
-      height: auto;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Video Player</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #000;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+    </style>
 </head>
 <body>
-  <video controls playsinline autoplay muted loop>
-    <source src="VDO.mp4" type="video/mp4">
-    เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
-  </video>
+    <iframe 
+        src="https://streamable.com/e/oo9tiw?autoplay=1&loop=1" 
+        frameborder="0" 
+        width="100%" 
+        height="100%" 
+        allowfullscreen 
+        allow="autoplay; fullscreen; picture-in-picture" 
+        playsinline
+        webkit-playsinline>
+    </iframe>
 </body>
 </html>
